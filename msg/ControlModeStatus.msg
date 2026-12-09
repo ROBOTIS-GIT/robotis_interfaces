@@ -21,6 +21,13 @@ string ARMS_LEFT=left
 string ARMS_RIGHT=right
 string ARMS_BOTH=both
 
+string CONTROL_SOURCE_TELEOP=teleop
+string CONTROL_SOURCE_MODEL_ACTION=model_action
+string CONTROL_SOURCE_SWITCHING=switching
+string CONTROL_SOURCE_STARTING=starting
+string CONTROL_SOURCE_NONE=none
+
+string control_source
 uint64 transition_id
 uint16 requested_control_mode
 uint16 active_control_mode
