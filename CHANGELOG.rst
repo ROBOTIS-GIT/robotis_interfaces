@@ -2,6 +2,11 @@
 Changelog for package robotis_interfaces
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.3.1 (2026-12-01)
+-----------
+* Modified tactile sensor custom message to support variable-length tactile pressure arrays.
+* Contributors: Hyunwoo Nam
+
 1.3.0 (2026-09-17)
 -----------
 * Add cyclo_teleoperation custom message and service interfaces.
