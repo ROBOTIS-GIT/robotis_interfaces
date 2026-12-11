@@ -2,6 +2,12 @@
 Changelog for package robotis_interfaces
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.3.2 (2026-12-11)
+------------------
+* Added ``control_source`` to ``ControlModeStatus`` with constants for ``teleop``, ``model_action``, ``switching``, ``starting``, and ``none``.
+* Removed ROS 2 Kilted from CI and Bloom releases.
+* Contributors: Taehun Lim
+
 1.3.1 (2026-12-01)
 -----------
 * Modified tactile sensor custom message to support variable-length tactile pressure arrays.
