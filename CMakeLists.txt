@@ -15,6 +15,7 @@ find_package(visualization_msgs REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/AttachmentGeometry.msg"
+  "msg/HandArmJoints.msg"
   "msg/HandJoints.msg"
   "msg/HandPressures.msg"
   "msg/MoveL.msg"

@@ -2,6 +2,11 @@
 Changelog for package robotis_interfaces
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.3.3 (2026-12-16)
+------------------
+* Added ``HandArmJoints`` with the 21 hand points of ``HandJoints`` and the elbow.
+* Contributors: Dayeon Woo
+
 1.3.2 (2026-12-11)
 ------------------
 * Added ``control_source`` to ``ControlModeStatus`` with constants for ``teleop``, ``model_action``, ``switching``, ``starting``, and ``none``.
